@@ -5,16 +5,11 @@ Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem
 **unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.**
 
 
-<table align="right" width="100%" border="2px">
-
-<tr> 
-  <td> <img   src="https://user-images.githubusercontent.com/14282562/49223467-03c62380-f409-11e8-9162-b2f728a247be.jpg"  </td> 
  
- 
-<td> <img   src="https://user-images.githubusercontent.com/14282562/49223467-03c62380-f409-11e8-9162-b2f728a247be.jpg"  </td> 
-</tr>
-</table>
 
 
+Solarized dark             |  Solarized Ocean
+:-------------------------:|:-------------------------:
+![](https://user-images.githubusercontent.com/14282562/49223467-03c62380-f409-11e8-9162-b2f728a247be.jpg)  |  ![](https://user-images.githubusercontent.com/14282562/49223467-03c62380-f409-11e8-9162-b2f728a247be.jpg)
  
  
