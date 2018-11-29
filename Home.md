@@ -8,7 +8,8 @@ Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem
 
 [New challenge](http://itech-softsolutions.com/)
 
-<img src="https://user-images.githubusercontent.com/14282562/49222208-70d7ba00-f405-11e8-94c0-e4272256d463.png" width="500px"  />
+
+<img align="right" src="https://user-images.githubusercontent.com/14282562/49222208-70d7ba00-f405-11e8-94c0-e4272256d463.png" width="500px"  />
 
 ![agualva-cacem](https://user-images.githubusercontent.com/14282562/49222208-70d7ba00-f405-11e8-94c0-e4272256d463.png)
 
