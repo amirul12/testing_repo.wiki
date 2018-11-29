@@ -5,28 +5,16 @@ Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem
 **unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.**
 
 
-<table width="60%" border="2px">
+<table align="right" width="100%" border="2px">
 
 <tr> 
-  <td> <img align="middle" src="https://user-images.githubusercontent.com/14282562/49223467-03c62380-f409-11e8-9162-b2f728a247be.jpg"  </td> 
+  <td> <img   src="https://user-images.githubusercontent.com/14282562/49223467-03c62380-f409-11e8-9162-b2f728a247be.jpg"  </td> 
  
  
-<td> <img align="middle" src="https://user-images.githubusercontent.com/14282562/49223467-03c62380-f409-11e8-9162-b2f728a247be.jpg"  </td> 
+<td> <img   src="https://user-images.githubusercontent.com/14282562/49223467-03c62380-f409-11e8-9162-b2f728a247be.jpg"  </td> 
 </tr>
 </table>
 
 
-<table align="right">
-  <tr>
-    <th>Month</th>
-    <th>Savings</th>
-  </tr>
-  <tr>
-    <td>January</td>
-    <td>$100</td>
-  </tr>
-  <tr>
-    <td>February</td>
-    <td>$80</td>
-  </tr>
-</table>
+ 
+ 
